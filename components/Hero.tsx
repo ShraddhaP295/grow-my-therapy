@@ -9,9 +9,10 @@ export default function Hero() {
         Helping adults feel grounded, supported, and emotionally resilient
         through compassionate, evidence-based therapy.
       </p>
-  <button className="mt-8 bg-primary text-white px-8 py-3 rounded-full">
-        Schedule a Consultation
-      </button> 
+  <button className="bg-yellow-500 text-black px-8 py-3 rounded-full shadow-lg">
+  Schedule a Consultation
+</button>
+
 
     </section>
   )
